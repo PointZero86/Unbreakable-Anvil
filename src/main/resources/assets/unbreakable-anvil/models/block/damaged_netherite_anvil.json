@@ -1,0 +1,6 @@
+{
+  "parent": "unbreakable-anvil:block/netherite_anvil",
+  "textures": {
+    "top": "unbreakable-anvil:block/damaged_netherite_anvil_top"
+  }
+}

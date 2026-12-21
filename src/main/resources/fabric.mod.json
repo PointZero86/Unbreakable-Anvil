@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "unbreakable-anvil",
+	"version": "${version}",
+	"name": "Unbreakable Anvil",
+	"description": "Adds an unbreakable variant of the anvil.",
+	"authors": [
+		"PointZero86"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/unbreakable-anvil/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.pointzero.unbreakableanvil.UnbreakableAnvil"
+		],
+		"client": [
+			"com.pointzero.unbreakableanvil.client.UnbreakableAnvilClient"
+		]
+	},
+	"mixins": [
+		"unbreakable-anvil.mixins.json",
+		{
+			"config": "unbreakable-anvil.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

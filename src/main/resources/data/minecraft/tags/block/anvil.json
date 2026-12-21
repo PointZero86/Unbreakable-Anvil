@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "unbreakable-anvil:netherite_anvil",
+    "unbreakable-anvil:chipped_netherite_anvil",
+    "unbreakable-anvil:damaged_netherite_anvil"
+  ]
+}

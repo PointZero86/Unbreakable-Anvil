@@ -1,0 +1,7 @@
+{
+  "block.unbreakable-anvil.netherite_anvil": "Netherite Anvil",
+  "block.unbreakable-anvil.chipped_netherite_anvil": "Chipped Netherite Anvil",
+  "block.unbreakable-anvil.damaged_netherite_anvil": "Damaged Netherite Anvil",
+
+  "itemGroup.unbreakable-anvil": "Unbreakable Anvils"
+}
