@@ -2,8 +2,6 @@ package com.pointzero.unbreakableanvil.block;
 
 import com.pointzero.unbreakableanvil.UnbreakableAnvil;
 import com.pointzero.unbreakableanvil.block.custom.NetheriteAnvilBlock;
-import com.pointzero.unbreakableanvil.item.ModItemGroups;
-import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
